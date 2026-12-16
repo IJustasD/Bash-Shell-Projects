@@ -1,4 +1,4 @@
-Creating various scripts using Bash
+Creating various scripts using Bash from a Roadmap website at https://roadmap.sh/shell-bash/projects
 
 hello.sh - greets the user and outputs the day
 
