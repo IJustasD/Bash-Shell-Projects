@@ -9,4 +9,6 @@ serverstats.sh - script that outputs the Uptime, CPU usage, Memory usage (free a
 
 nginx-log-analyzer- given a nginx access log it sorts out the top 5 and prints out the top 5 ip adresses with most requests, most requested paths, response status codes as well as user agents
 
-.
+setup.sh - Shell script that installs Netdata
+test_dashboard.sh - Script that puts a stress test to the system and to test the monitoring system on a browser "http://localhost:19999"
+cleanup.sh - Shell script that deletes Netdata from the system. 
