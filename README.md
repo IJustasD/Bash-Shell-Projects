@@ -12,3 +12,6 @@ nginx-log-analyzer- given a nginx access log it sorts out the top 5 and prints o
 setup.sh - Shell script that installs Netdata
 test_dashboard.sh - Script that puts a stress test to the system and to test the monitoring system on a browser "http://localhost:19999"
 cleanup.sh - Shell script that deletes Netdata from the system. 
+
+dummy.sh - script that runs forever and writes messages to a log file every 10 seconds. 
+dummy.service - service file that starts the app automatically and lets it run in the background.
