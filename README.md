@@ -15,3 +15,5 @@ cleanup.sh - Shell script that deletes Netdata from the system.
 
 dummy.sh - script that runs forever and writes messages to a log file every 10 seconds. 
 dummy.service - service file that starts the app automatically and lets it run in the background.
+
+basic-dockefile - A Dockerfile that builds a Docker image
